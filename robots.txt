@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://singokreborn.kr/sitemap.xml
