@@ -185,3 +185,13 @@ details.grade .info th{width:120px}
 .review blockquote{margin:0;font-size:15.5px;line-height:1.7;color:var(--ink)}
 .review figcaption{margin-top:auto;color:var(--muted);font-size:13px}
 @media(max-width:900px){.reviews{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:82%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}.review{scroll-snap-align:start}}
+
+.guide{position:relative;height:56px;background:linear-gradient(#eef2fb,#e6ecf8);overflow:hidden;border-bottom:1px solid var(--line)}
+.guide::after{content:"";position:absolute;left:0;right:0;bottom:9px;border-bottom:2px dashed #c9d3ea}
+.guide .walk{position:absolute;top:4px;left:0;width:max-content;display:flex;align-items:flex-end;gap:6px;white-space:nowrap;pointer-events:none;animation:gwalk 11s ease-in-out infinite alternate}
+.guide .cat{width:36px;height:48px;object-fit:contain;animation:gbob .45s ease-in-out infinite alternate,gface 22s steps(1) infinite}
+.guide .bubble{margin-bottom:16px;background:#fff;color:var(--navy);font-weight:800;font-size:13.5px;padding:6px 12px;border-radius:14px 14px 14px 4px;box-shadow:0 2px 6px rgba(27,47,110,.15)}
+@keyframes gwalk{from{left:0;transform:translateX(8px)}to{left:100%;transform:translateX(calc(-100% - 8px))}}
+@keyframes gbob{from{translate:0 0}to{translate:0 -3px}}
+@keyframes gface{0%{scale:1 1}50%{scale:-1 1}}
+@media(prefers-reduced-motion:reduce){.guide .walk,.guide .cat{animation:none}.guide .walk{left:8px}}
