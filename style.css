@@ -104,6 +104,7 @@ footer strong{color:#fff}
 .logo img{width:40px;height:40px;border-radius:9px;background:#fff;flex:none}
 .logo span{display:block}
 .logo small.lic{display:none}
+.full.few{background:#f08a24}
 .greet img{float:left;width:84px;height:auto;margin:0 12px 2px 0;background:#fff;border-radius:12px;padding:3px}
 .greet::after{content:"";display:block;clear:both}
 .greet{background:rgba(247,196,55,.14);border-left:4px solid var(--sun);color:#fff !important;font-size:16.5px !important;font-weight:600;border-radius:8px;padding:10px 14px;margin:0 0 16px !important}
